@@ -1,0 +1,9 @@
+# Security Overview
+
+- AES-256 GCM ensures both confidentiality and integrity of stored files.
+- Environment variable key management; key never hardcoded.
+- Metadata tracked in JSON database.
+- Recommendations:
+  - Use HTTPS in production
+  - Store keys in KMS or Vault
+  - Add authentication & malware scanning
